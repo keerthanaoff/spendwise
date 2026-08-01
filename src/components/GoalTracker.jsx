@@ -55,7 +55,7 @@ export default function GoalTracker({ goal, setGoal, netSavings }) {
           </div>
           <div className="grid-cols-2">
             <div className="input-group">
-              <label className="input-label font-mono">Target ($)</label>
+              <label className="input-label font-mono">Target (₹)</label>
               <input
                 type="number"
                 required
@@ -66,7 +66,7 @@ export default function GoalTracker({ goal, setGoal, netSavings }) {
               />
             </div>
             <div className="input-group">
-              <label className="input-label font-mono">Saved ($)</label>
+              <label className="input-label font-mono">Saved (₹)</label>
               <input
                 type="number"
                 required
@@ -101,8 +101,8 @@ export default function GoalTracker({ goal, setGoal, netSavings }) {
           <div className="goal-details">
             <h3 className="goal-title">{goal.title}</h3>
             <div className="goal-metrics font-mono">
-              <span>SAVED: ${goal.savedAmount}</span>
-              <span>TARGET: ${goal.targetAmount}</span>
+              <span>SAVED: ₹{goal.savedAmount}</span>
+              <span>TARGET: ₹{goal.targetAmount}</span>
             </div>
           </div>
 
@@ -127,7 +127,7 @@ export default function GoalTracker({ goal, setGoal, netSavings }) {
             </h4>
             {monthsToGoal ? (
               <p className="forecast-desc">
-                Based on your logged net savings (<strong>${netSavings.toFixed(2)}</strong>), you save an average of <strong>${averageMonthlySavings.toFixed(2)}</strong> monthly. At this pace, you will reach your goal of <strong>{goal.title}</strong> in approximately <strong className="highlight">{monthsToGoal} months</strong>.
+                Based on your logged net savings (<strong>₹{netSavings.toFixed(2)}</strong>), you save an average of <strong>₹{averageMonthlySavings.toFixed(2)}</strong> monthly. At this pace, you will reach your goal of <strong>{goal.title}</strong> in approximately <strong className="highlight">{monthsToGoal} months</strong>.
               </p>
             ) : (
               <p className="forecast-warning font-mono">

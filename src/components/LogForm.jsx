@@ -65,7 +65,7 @@ export default function LogForm({ categories, handleAddTransaction }) {
           
           <div className="grid-cols-2">
             <div className="input-group">
-              <label className="input-label font-mono">Amount ($)</label>
+              <label className="input-label font-mono">Amount (₹)</label>
               <input
                 type="number"
                 required

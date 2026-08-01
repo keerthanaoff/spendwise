@@ -99,20 +99,20 @@ export default function LedgerDashboard() {
               <span className="kpi-label font-mono">// INCOME</span>
               <span className="kpi-value income font-mono">
                 <ArrowUpRight className="kpi-icon" />
-                ${totalIncome.toFixed(2)}
+                ₹{totalIncome.toFixed(2)}
               </span>
             </div>
             <div className="kpi-card glass">
               <span className="kpi-label font-mono">// EXPENSES</span>
               <span className="kpi-value expense font-mono">
                 <ArrowDownRight className="kpi-icon" />
-                ${totalExpense.toFixed(2)}
+                ₹{totalExpense.toFixed(2)}
               </span>
             </div>
             <div className="kpi-card glass">
               <span className="kpi-label font-mono">// NET SAVINGS</span>
               <span className={`kpi-value font-mono ${netSavings >= 0 ? '' : 'expense'}`}>
-                ${netSavings.toFixed(2)}
+                ₹{netSavings.toFixed(2)}
               </span>
             </div>
           </div>

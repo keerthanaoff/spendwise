@@ -53,7 +53,7 @@ export default function LedgerTable({ transactions, handleDeleteTransaction, fil
 
               <div className="row-right">
                 <span className={`row-amount font-mono ${tx.type === 'income' ? 'income-text' : 'expense-text'}`}>
-                  {tx.type === 'income' ? '+' : '-'}${tx.amount.toFixed(2)}
+                  {tx.type === 'income' ? '+' : '-'}₹{tx.amount.toFixed(2)}
                 </span>
                 <button
                   onClick={() => handleDeleteTransaction(tx.id)}
